@@ -1,6 +1,6 @@
 👋 Hi, I’m Jeroen Taverne.
 
-If someone wants to start producing MSX Pico cartridges, please send me an email: msxpico@gmail.com
+If someone wants to start selling or producing MSX Pico cartridges, please send me an email: msxpico@gmail.com
 
 I have created a multipurpose cartridge for MSX computers.
 This cartridge is completely software defined; no FPGA or CPLD is involved.
