@@ -1,1 +1,1 @@
-** Website is up now: http://www.msxpico.com**
+Real website is up now: http://www.msxpico.com
